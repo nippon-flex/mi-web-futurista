@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gloriana Millán Peluquería | Belleza Profesional en Quito</title>
+    <meta name="description" content="Estilista profesional en Quito. Especializada en balayage, coloración, keratina TRUSS. +300 clientas felices. Agenda tu cita ahora.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <img src="https://topografiamillan.com/wp-content/uploads/202508/logopeluqueria-removebg-preview.png" alt="Loading" class="loader-logo">
+            <p class="loader-text">Cargando experiencia futurista...</p>
+        </div>
+    </div>
+
+    <!-- Canvas de Partículas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Efectos de resplandor -->
+    <div class="glow-effect glow-1"></div>
+    <div class="glow-effect glow-2"></div>
+    <div class="glow-effect glow-3"></div>
+
+    <!-- Navegación -->
+    <nav id="navbar">
+        <div class="logo-container">
+            <img src="https://topografiamillan.com/wp-content/uploads/202508/logopeluqueria-removebg-preview.png" alt="Gloriana Millán Logo">
+            <span style="font-weight: 700; font-size: 1.2rem;">Gloriana Millán</span>
+        </div>
+        <div class="menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre">Sobre Mí</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#agendar">Agendar Cita</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a href="#faq">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Redes Sociales con Iconos Propios -->
+    <div class="social-networks">
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@glorianamillanpeluqueria?lang=es" target="_blank" class="social-link social-tiktok" title="TikTok">
+            <svg viewBox="0 0 24 24" fill="white">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/glorianamillan.peluqueria" target="_blank" class="social-link social-facebook" title="Facebook">
+            <svg viewBox="0 0 24 24" fill="white">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/glorianamillan.peluqueria" target="_blank" class="social-link social-instagram" title="Instagram">
+            <svg viewBox="0 0 24 24" fill="white">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+            </svg>
+        </a>
+
+        <!-- Threads -->
+        <a href="https://www.threads.net/@glorianamillan.peluqueria" target="_blank" class="social-link social-threads" title="Threads">
+            <svg viewBox="0 0 24 24" fill="black">
+                <path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 013.02.142l-.126.742c-.96-.12-1.917-.142-2.84-.065-1.126.094-2.113.445-2.777 1.007-.6.506-.93 1.18-.878 1.897.048.718.438 1.337 1.098 1.744.616.38 1.412.563 2.237.513 1.28-.062 2.25-.516 2.883-1.348.507-.667.832-1.592.964-2.749-.872-.279-1.847-.437-2.904-.47a.985.985 0 01-.013-1.97c1.45.05 2.72.29 3.776.714.915.369 1.677.888 2.265 1.542.588.654.988 1.44 1.188 2.336.411 1.843.236 4.363-1.935 6.575-1.854 1.888-4.173 2.798-7.304 2.867z"/>
+            </svg>
+        </a>
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/593992813230" target="_blank" class="social-link social-whatsapp" title="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="white">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Gloriana Millán</h1>
+            <p>Estilista Profesional | Experta en Balayage & Coloración | Quito, Ecuador</p>
+            <a href="#agendar" class="cta-button">Agenda Tu Cita Ahora</a>
+        </div>
+    </section>
+
+    <!-- Sobre Gloriana -->
+    <section class="about" id="sobre">
+        <h2 class="section-title">Sobre Gloriana Millán</h2>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://topografiamillan.com/wp-content/uploads/202508/foto-gloriana.jpg" alt="Gloriana Millán - Estilista Profesional">
+            </div>
+            <div class="about-text">
+                <h3>Belleza Profesional con Pasión y Dedicación</h3>
+                <p>Soy Gloriana Millán, estilista profesional y empresaria dedicada a la belleza en Quito, Ecuador. Mi pasión es resaltar la belleza única de cada clienta a través de técnicas avanzadas y atención personalizada.</p>
+                <p>Especializada en balayage, coloración avanzada, keratina TRUSS, cortes modernos, tratamientos capilares y manicura. Trabajo exclusivamente con productos premium TRUSS para garantizar resultados excepcionales y duraderos.</p>
+                <p>Mi enfoque se centra en entender las necesidades de cada clienta, adaptando técnicas y estilos a medida para lograr el look perfecto que destaque su personalidad y estilo único.</p>
+            </div>
+        </div>
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">300+</div>
+                <div class="stat-label">Clientas Felices</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Productos Premium</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">5★</div>
+                <div class="stat-label">Calificación</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios - Carrusel -->
+    <section class="services" id="servicios">
+        <h2 class="section-title">Servicios Profesionales</h2>
+        <div class="services-carousel">
+            <div class="carousel-container" id="servicesCarousel">
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Balayage</h3>
+                    <p>Técnica de iluminación natural y sofisticada</p>
+                    <ul>
+                        <li>Balayage Rubio</li>
+                        <li>Morena Iluminada</li>
+                        <li>Cenizo</li>
+                        <li>Platinado</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Coloración</h3>
+                    <p>Coloración global y retoque de raíces profesional</p>
+                    <ul>
+                        <li>Rojo Cereza</li>
+                        <li>Cobre Encendido</li>
+                        <li>Tonos Personalizados</li>
+                        <li>Corrección de Color</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3>Keratina TRUSS</h3>
+                    <p>Tratamiento alisador y reconstructor premium</p>
+                    <ul>
+                        <li>Cabello Corto</li>
+                        <li>Cabello Mediano</li>
+                        <li>Cabello Largo</li>
+                        <li>Resultados Duraderos</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💅</div>
+                    <h3>Manicura & Uñas</h3>
+                    <p>Diseños profesionales y cuidado de uñas</p>
+                    <ul>
+                        <li>Manicura Básica</li>
+                        <li>Manicura Avanzada</li>
+                        <li>Uñas Permanentes</li>
+                        <li>Uñas Acrílicas</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌟</div>
+                    <h3>Tratamientos TRUSS</h3>
+                    <p>Tratamientos capilares profesionales de alta gama</p>
+                    <ul>
+                        <li>Hidratante Profundo</li>
+                        <li>Miracle Hair Spa</li>
+                        <li>Infusion para Rubias</li>
+                        <li>Detox Cuero Cabelludo</li>
+                        <li>Sellado Brillo</li>
+                        <li>Matiz Post-Balayage</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Cortes Modernos</h3>
+                    <p>Cortes adaptados a tu estilo y personalidad</p>
+                    <ul>
+                        <li>Cortes de Tendencia</li>
+                        <li>Capas y Flequillos</li>
+                        <li>Cortes Texturizados</li>
+                        <li>Asesoría Personalizada</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-btn" onclick="scrollCarousel('servicesCarousel', -1)">◀</button>
+                <button class="carousel-btn" onclick="scrollCarousel('servicesCarousel', 1)">▶</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería - Carrusel -->
+    <section class="gallery" id="galeria">
+        <h2 class="section-title">Galería de Transformaciones</h2>
+        <div class="gallery-carousel">
+            <div class="gallery-container" id="galleryCarousel">
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/balayage.jpg" alt="Balayage">
+                    <div class="gallery-overlay">
+                        <h4>Balayage Premium</h4>
+                        <p>Iluminación natural y sofisticada</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/balayage-morena-iluminada-sonriendo.jpg" alt="Morena Iluminada">
+                    <div class="gallery-overlay">
+                        <h4>Morena Iluminada</h4>
+                        <p>Tonos cálidos y naturales</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/Balayage-cenizo.jpg" alt="Balayage Cenizo">
+                    <div class="gallery-overlay">
+                        <h4>Balayage Cenizo</h4>
+                        <p>Elegancia en tonos fríos</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/Balayage-antes-despues-Rubio-claro.jpg" alt="Rubio Claro">
+                    <div class="gallery-overlay">
+                        <h4>Transformación Rubio</h4>
+                        <p>Antes y después impactante</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/Rojo-cereza.jpg" alt="Rojo Cereza">
+                    <div class="gallery-overlay">
+                        <h4>Rojo Cereza Intenso</h4>
+                        <p>Color vibrante y duradero</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/cobre-encendido-scaled.jpg" alt="Cobre Encendido">
+                    <div class="gallery-overlay">
+                        <h4>Cobre Encendido</h4>
+                        <p>Tonos cálidos radiantes</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/balayage-morena-iluminada.jpg" alt="Balayage Morena">
+                    <div class="gallery-overlay">
+                        <h4>Balayage Castaño</h4>
+                        <p>Luminosidad natural</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/hidratante.jpg" alt="Tratamiento Hidratante">
+                    <div class="gallery-overlay">
+                        <h4>Tratamiento Hidratante</h4>
+                        <p>Recuperación y brillo</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/miracle.jpg" alt="Miracle Hair Spa">
+                    <div class="gallery-overlay">
+                        <h4>Miracle Hair Spa</h4>
+                        <p>Transformación total</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://topografiamillan.com/wp-content/uploads/202508/tratamiento-truss-rubia.jpg" alt="Tratamiento TRUSS">
+                    <div class="gallery-overlay">
+                        <h4>Infusion para Rubias</h4>
+                        <p>Cuidado especializado</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-nav">
+                <button class="carousel-btn" onclick="scrollCarousel('galleryCarousel', -1)">◀</button>
+                <button class="carousel-btn" onclick="scrollCarousel('galleryCarousel', 1)">▶</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section class="testimonials" id="testimonios">
+        <h2 class="section-title">Lo Que Dicen Nuestras Clientas</h2>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "Gloriana es increíble! Mi balayage quedó perfecto, exactamente como lo imaginaba. Su atención es súper personalizada y los productos TRUSS dejaron mi cabello espectacular."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">M</div>
+                    <div class="author-info">
+                        <h5>María Fernanda</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "Llevo más de un año viniendo con Gloriana y siempre salgo feliz. El color rojo cereza que me hizo es espectacular y dura muchísimo. Totalmente recomendada!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">A</div>
+                    <div class="author-info">
+                        <h5>Andrea López</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "La keratina TRUSS cambió completamente mi cabello. Gloriana es una profesional de primera, explica todo el proceso y el resultado es increíble. 100% recomendada."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">C</div>
+                    <div class="author-info">
+                        <h5>Carolina Sánchez</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "Los tratamientos TRUSS son lo máximo! Mi cabello estaba muy maltratado y ahora luce saludable y brillante. Gloriana sabe exactamente lo que hace."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">V</div>
+                    <div class="author-info">
+                        <h5>Verónica Morales</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "El balayage cenizo que me hizo Gloriana superó mis expectativas. Es una artista del color y su atención es cálida y profesional. Mil veces recomendada!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">D</div>
+                    <div class="author-info">
+                        <h5>Diana Castro</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-text">
+                    "Encontré a Gloriana por Instagram y fue el mejor descubrimiento. Mi manicura permanente quedó hermosa y mi cabello nunca ha lucido tan bien. ¡La mejor!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">S</div>
+                    <div class="author-info">
+                        <h5>Sofía Ramírez</h5>
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendar Cita -->
+    <section class="booking" id="agendar">
+        <h2 class="section-title">Agenda Tu Cita</h2>
+        <div class="booking-container">
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="name">Nombre Completo *</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre completo">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Teléfono / WhatsApp *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="099 123 4567">
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Servicio Deseado *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Selecciona un servicio</option>
+                        <option value="Balayage Rubio">Balayage Rubio</option>
+                        <option value="Balayage Morena Iluminada">Balayage Morena Iluminada</option>
+                        <option value="Balayage Cenizo">Balayage Cenizo</option>
+                        <option value="Balayage Platinado">Balayage Platinado</option>
+                        <option value="Coloración Global">Coloración Global</option>
+                        <option value="Retoque de Raíces">Retoque de Raíces</option>
+                        <option value="Rojo Cereza">Rojo Cereza</option>
+                        <option value="Cobre Encendido">Cobre Encendido</option>
+                        <option value="Keratina TRUSS Corto">Keratina TRUSS - Cabello Corto</option>
+                        <option value="Keratina TRUSS Mediano">Keratina TRUSS - Cabello Mediano</option>
+                        <option value="Keratina TRUSS Largo">Keratina TRUSS - Cabello Largo</option>
+                        <option value="Manicura Básica">Manicura Básica</option>
+                        <option value="Manicura Avanzada">Manicura Avanzada</option>
+                        <option value="Uñas Permanentes">Uñas Permanentes</option>
+                        <option value="Uñas Acrílicas">Uñas Acrílicas</option>
+                        <option value="Tratamiento Hidratante">Tratamiento Hidratante</option>
+                        <option value="Miracle Hair Spa">Miracle Hair Spa</option>
+                        <option value="Infusion para Rubias">Infusion para Rubias</option>
+                        <option value="Detox Cuero Cabelludo">Detox Cuero Cabelludo</option>
+                        <option value="Sellado Brillo">Sellado Brillo</option>
+                        <option value="Matiz Post-Balayage">Matiz Post-Balayage</option>
+                        <option value="Corte Moderno">Corte Moderno</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Fecha Preferida *</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Hora Preferida *</label>
+                    <input type="time" id="time" name="time" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Comentarios Adicionales</label>
+                    <textarea id="message" name="message" placeholder="Cuéntanos más sobre lo que deseas..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Enviar Solicitud por WhatsApp 💬</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contacto y Ubicación -->
+    <section class="contact" id="contacto">
+        <h2 class="section-title">Ubicación y Contacto</h2>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h4>Dirección</h4>
+                        <p>Alonso de Angulo y Pedro de Alfaro<br>Quito, Ecuador<br>Código Plus: QF3H56J</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">💬</div>
+                    <div class="contact-details">
+                        <h4>WhatsApp</h4>
+                        <p><a href="https://wa.me/593992813230" style="color: var(--primary); text-decoration: none;">+593 99 281 3230</a></p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">⏰</div>
+                    <div class="contact-details">
+                        <h4>Horario</h4>
+                        <p>Lunes a Sábado: 9:00 - 19:00<br>Domingo: Solo con cita previa</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📱</div>
+                    <div class="contact-details">
+                        <h4>Redes Sociales</h4>
+                        <p>Síguenos en nuestras redes para ver trabajos recientes y promociones</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <a href="https://www.google.com/maps/search/?api=1&query=Alonso+de+Angulo+y+Pedro+de+Alfaro,Quito,Ecuador" target="_blank" style="display:block;width:100%;height:400px;background:#333;text-align:center;padding-top:180px;color:var(--primary);font-size:1.2rem;font-weight:bold;text-decoration:none;">
+                    Ver Ubicación en Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <h2 class="section-title">Preguntas Frecuentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Cómo puedo agendar una cita?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Puedes agendar tu cita a través de WhatsApp al +593 99 281 3230, usando el formulario en esta página, o contactándome por mis redes sociales. Te responderé inmediatamente para confirmar disponibilidad.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Cuánto tiempo dura un servicio de balayage?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Un servicio de balayage generalmente toma entre 3 a 4 horas, dependiendo del largo y grosor del cabello, así como del tono deseado. Incluye consulta previa, aplicación, proceso y finalización con tratamiento.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Qué productos utilizas?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Trabajo exclusivamente con productos originales TRUSS, una marca premium reconocida internacionalmente por su calidad y resultados profesionales. Esto garantiza cuidado, durabilidad y acabados excepcionales.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Cuánto dura la keratina TRUSS?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>La keratina TRUSS tiene una duración aproximada de 3 a 5 meses, dependiendo del cuidado posterior, tipo de cabello y frecuencia de lavado. Te daré recomendaciones personalizadas para prolongar los resultados.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Ofrecen servicios a domicilio?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Actualmente atiendo en mi estudio profesional equipado con todo lo necesario para brindarte la mejor experiencia. La ubicación es céntrica y de fácil acceso en Quito.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Qué cuidados debo tener después de un balayage?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Recomiendo usar shampoo y acondicionador sin sulfatos, evitar agua muy caliente, aplicar protector térmico antes del secador/plancha, y realizar tratamientos hidratantes cada 15 días. Te daré una guía completa personalizada.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Aceptan métodos de pago?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Acepto efectivo y transferencias bancarias. Los detalles de pago se coordinan al momento de agendar la cita. Solicito un anticipo para reservar el horario.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <span>¿Puedo llevar una foto de referencia?</span>
+                    <span class="faq-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    <p>¡Por supuesto! Me encanta que traigas fotos de referencia. Esto me ayuda a entender mejor tu visión y expectativas. Juntas definiremos el mejor plan para lograr el look que deseas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="https://topografiamillan.com/wp-content/uploads/202508/logopeluqueria-removebg-preview.png" alt="Gloriana Millán Logo">
+            </div>
+            <div class="footer-social">
+                <a href="https://www.tiktok.com/@glorianamillanpeluqueria?lang=es" target="_blank" title="TikTok">📱</a>
+                <a href="https://www.facebook.com/glorianamillan.peluqueria" target="_blank" title="Facebook">📘</a>
+                <a href="https://www.instagram.com/glorianamillan.peluqueria" target="_blank" title="Instagram">📷</a>
+                <a href="https://www.threads.net/@glorianamillan.peluqueria" target="_blank" title="Threads">🧵</a>
+                <a href="https://wa.me/593992813230" target="_blank" title="WhatsApp">💬</a>
+            </div>
+            <div class="footer-text">
+                <p>&copy; 2024 Gloriana Millán Peluquería. Todos los derechos reservados.</p>
+                <p>Quito, Ecuador | +593 99 281 3230</p>
+                <p>Diseñado con pasión para resaltar tu belleza ✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Asistente IA -->
+    <div class="ai-assistant">
+        <button class="ai-button" id="aiButton">🤖</button>
+        <div class="ai-chat" id="aiChat">
+            <div class="ai-header">
+                <h3>💬 Asistente Virtual</h3>
+                <button class="ai-close" id="aiClose">✕</button>
+            </div>
+            <div class="ai-messages" id="aiMessages">
+                <div class="ai-message bot">
+                    ¡Hola! 👋 Soy tu asistente virtual. ¿En qué puedo ayudarte hoy?
+                    <br><br>
+                    Puedes preguntarme sobre:
+                    <br>• Servicios disponibles
+                    <br>• Precios
+                    <br>• Horarios
+                    <br>• Ubicación
+                    <br>• Agendar una cita
+                </div>
+            </div>
+            <div class="ai-input-container">
+                <input type="text" class="ai-input" id="aiInput" placeholder="Escribe tu pregunta...">
+                <button class="ai-send" id="aiSend">Enviar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
